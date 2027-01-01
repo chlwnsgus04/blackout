@@ -1,0 +1,13 @@
+{
+ "title": "블랙아웃: 마지막 무선국",
+ "parts": [
+  {"id":"p1","no":1,"name":"디지털 전자 회로","weapon":"주먹","place":"비 내리는 폐중계소","chapters":[
+    {"id":"p1c1","no":1,"name":"IoT 통신망 전원설비 실무","file":"content/p1c1.json","needLv":1,"topics":["전원 회로"]},
+    {"id":"p1c2","no":2,"name":"전송시스템 구축 요구사항 분석","needLv":5,"topics":["증폭 회로","발진 회로"]},
+    {"id":"p1c3","no":3,"name":"무선통신망 구축 실시 설계","needLv":7,"topics":["변/복조 회로"]},
+    {"id":"p1c4","no":4,"name":"디지털 회로 설계","needLv":9,"topics":["펄스 회로","논리 회로","응용 논리 회로"]}]},
+  {"id":"p2","no":2,"name":"","weapon":"칼","place":"지하 통신구","chapters":[]},
+  {"id":"p3","no":3,"name":"","weapon":"총","place":"눈 덮인 해안 레이더 기지","chapters":[]}
+ ],
+ "final": {"open": false, "name": "잡음의 본체", "perLimb": 20, "pass": 16}
+}

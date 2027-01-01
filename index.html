@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>블랙아웃: 마지막 무선국</title>
+<meta name="claude:search" content="무선설비기사 필기 개념을 정리하는 스토리형 액션 퀴즈 게임. 지도에서 파트와 챕터를 고르고, 4지선다 문제를 1~4번 키로 풀어 전원회로와 설비 기계 모습의 적을 쓰러뜨린다. 레벨, 보스전, 보석 조각, 오답 노트가 있고 비 내리는 폐중계소를 어둡고 사실적으로 그렸다. 학습 게임, 시험 대비 RPG.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;800&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/game.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0f1211"></head><body>
+<canvas id="cv" role="img" aria-label="비 내리는 폐중계소에서 무선설비기사와 설비 기계가 맞선 장면"></canvas>
+
+<main id="title" class="screen"><h1>블랙아웃<span>마지막 무선국</span></h1><p>모든 통신이 끊긴 밤, 무선설비기사 한 명이 중계소를 다시 켠다.</p>
+<button id="go" class="pri">시작하기</button><button id="inst" class="sec" hidden>앱으로 설치</button><p class="key"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> 답을 골라 공격 <kbd>Enter</kbd> 계속</p></main>
+
+<main id="hub" class="screen" hidden>
+<header class="bar"><strong id="brand">블랙아웃</strong><nav id="nav" aria-label="화면"><button data-v="map">지도</button><button data-v="gems">보석</button><button data-v="notes">오답 노트</button><button data-v="fixes">자료 정정</button></nav>
+<div class="lv"><b id="lvn"></b><div class="xp"><i id="xpb"></i></div><span id="xpt"></span></div><button id="snd" class="ic" aria-pressed="true">소리 켬</button><button id="full" class="ic">전체 화면</button></header>
+<section id="v-map" class="view"><div id="map"><canvas id="terrain" aria-hidden="true"></canvas><svg id="route" aria-hidden="true"></svg><div id="nodes"></div></div>
+<div id="mhead"><button id="back" hidden>전체 지도</button><h2 id="mt"></h2><p id="ms"></p></div><aside id="panel" hidden></aside></section>
+<section id="v-gems" class="view pad" hidden></section><section id="v-notes" class="view pad" hidden></section><section id="v-fixes" class="view pad" hidden></section></main>
+
+<main id="battle" class="screen" hidden><div id="stage"><div class="hud"><div><span id="pn"></span><div class="hp"><i id="ph"></i></div></div><div class="mid" id="prog"></div><div><span id="en"></span><div class="cells" id="eh"></div></div></div><div id="combo"></div><button id="quit">나가기</button></div>
+<section id="quiz"><div class="in"><p id="qt"></p><p id="q" aria-live="polite"></p><div id="opt"></div><div id="exp" hidden aria-live="polite"></div></div></section></main>
+
+<div id="story" hidden><p id="line" aria-live="polite"></p><button id="skip">건너뛰기</button><span>Enter 또는 화면을 눌러 계속</span></div>
+<div id="warn" hidden><b></b><span></span></div>
+<div id="modal" hidden role="dialog" aria-modal="true"><div id="mbox"></div></div>
+<script src="js/sound.js"></script><script src="js/machines.js"></script><script src="js/engine.js"></script><script src="js/map.js"></script><script src="js/game.js"></script><script src="js/app.js"></script>
+<script src="pwa.js"></script>
+</body></html>
